@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ShopSwift — Modern responsive E-commerce Product Catalog with client-side routing and cart persistence built by Rudhra S." />
+  <meta name="author" content="Rudhra S" />
+  <title>ShopSwift | E-Commerce Product Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="brand" data-route="home">Shop<span>Swift</span></a>
+
+    <nav aria-label="Main Navigation" class="nav-links">
+      <a href="#home" class="nav-link active" data-route="home">Catalog</a>
+      <a href="#categories" class="nav-link" data-route="categories">Categories</a>
+      <a href="#cart" class="nav-link" data-route="cart">
+        Cart <span id="cart-badge" class="badge">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <!-- Dynamic views render here via client-side routing in app.js -->
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ShopSwift Capstone Project — Built by <strong>Rudhra S</strong></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
